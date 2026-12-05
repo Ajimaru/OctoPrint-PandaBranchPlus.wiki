@@ -7,6 +7,8 @@ ESP32-S3 power distributor: 5 Type-C and 5 MX3.0 24V channels) from OctoPrint. E
 can follow the printer state, a temperature, or your manual switch. Settings are described
 on the [Configuration](Configuration) page.
 
+The interface follows OctoPrint's language setting; English and German are included.
+
 ## How it works
 
 ```mermaid
@@ -39,7 +41,7 @@ flowchart LR
 
 ## The channel tab
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/bce9a33e17d14603e0dda1188146d49c1c716b76/assets/img/channels.png" width="588" alt="Channel cards with type badge, live state and state matrix">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/54c3a291a658af4c0a0d07040af5574b70e664e6/assets/img/channels.png" width="588" alt="Channel cards with type badge, live state and state matrix">
 
 Each channel has a card with its number, the fixed **type badge**, an editable **label**,
 the live **ON/OFF** state, the **Auto/Manual** switch and a switch button. In auto mode the
@@ -65,7 +67,7 @@ Typical setups:
 
 ### Temperature rule
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/bce9a33e17d14603e0dda1188146d49c1c716b76/assets/img/temperature-rule.png" width="588" alt="Channel card with a bed temperature rule">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/54c3a291a658af4c0a0d07040af5574b70e664e6/assets/img/temperature-rule.png" width="588" alt="Channel card with a bed temperature rule">
 
 A temperature rule switches a channel when the bed, tool or chamber reaches a threshold. It
 releases only once the value drops below the threshold minus the hysteresis, so it does not
@@ -84,7 +86,7 @@ confirmation first (configurable), because that is where heaters and pumps live.
 
 ## Sidebar
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/bce9a33e17d14603e0dda1188146d49c1c716b76/assets/img/sidebar.png" width="300" alt="Sidebar panel with one chip per channel">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/54c3a291a658af4c0a0d07040af5574b70e664e6/assets/img/sidebar.png" width="300" alt="Sidebar panel with one chip per channel">
 
 One chip per channel: **red border = on**, **green = off**, **yellow = unknown** (hub not
 connected or no state yet). The panel can be hidden in the settings.
