@@ -14,7 +14,7 @@ itself (not the printer; there is no auto-detect) and click **Test connection**.
 uses the values currently in the dialog, including unsaved ones, and reports the number of
 channels it found.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/eeb601504b6239f5e4ffb5949ef967f483b6b222/assets/img/settings.png" width="640" alt="Panda Branch Plus settings dialog">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/927b732d1824e925312612bdc214ee13230bb5bd/assets/img/settings.png" width="640" alt="Panda Branch Plus settings dialog">
 
 > [!WARNING]
 > The Panda's own WebSocket interface has **no authentication**: anyone who can reach the
