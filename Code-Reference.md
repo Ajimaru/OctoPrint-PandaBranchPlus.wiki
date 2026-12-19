@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`927b732`](https://github.com/Ajimaru/OctoPrint-PandaBranchPlus/commit/927b732d1824e925312612bdc214ee13230bb5bd)
+> Generated from the Python docstrings and JSDoc comments at commit [`afcdcb6`](https://github.com/Ajimaru/OctoPrint-PandaBranchPlus/commit/afcdcb67cd79ba6af77c04fc39286b998c8ad175)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_pandabranchplus`](#octoprint_pandabranchplus) · [`octoprint_pandabranchplus.hardware`](#octoprint_pandabranchplushardware) · [`octoprint_pandabranchplus.panda_ws`](#octoprint_pandabranchpluspanda_ws) · [`octoprint_pandabranchplus.rules`](#octoprint_pandabranchplusrules)

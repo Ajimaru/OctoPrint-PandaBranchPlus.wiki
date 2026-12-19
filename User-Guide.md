@@ -41,7 +41,7 @@ flowchart LR
 
 ## The channel tab
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/927b732d1824e925312612bdc214ee13230bb5bd/assets/img/channels.png" width="588" alt="Channel cards with type badge, live state and state matrix">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/afcdcb67cd79ba6af77c04fc39286b998c8ad175/assets/img/channels.png" width="588" alt="Channel cards with type badge, live state and state matrix">
 
 Each channel has a card with its number, the fixed **type badge**, an editable **label**,
 the live **ON/OFF** state, the **Auto/Manual** switch and a switch button. In auto mode the
@@ -67,7 +67,7 @@ Typical setups:
 
 ### Temperature rule
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/927b732d1824e925312612bdc214ee13230bb5bd/assets/img/temperature-rule.png" width="588" alt="Channel card with a bed temperature rule">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/afcdcb67cd79ba6af77c04fc39286b998c8ad175/assets/img/temperature-rule.png" width="588" alt="Channel card with a bed temperature rule">
 
 A temperature rule switches a channel when the bed, tool or chamber reaches a threshold. It
 releases only once the value drops below the threshold minus the hysteresis, so it does not
@@ -86,7 +86,7 @@ confirmation first (configurable), because that is where heaters and pumps live.
 
 ## Sidebar
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/927b732d1824e925312612bdc214ee13230bb5bd/assets/img/sidebar.png" width="300" alt="Sidebar panel with one chip per channel">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-PandaBranchPlus/afcdcb67cd79ba6af77c04fc39286b998c8ad175/assets/img/sidebar.png" width="300" alt="Sidebar panel with one chip per channel">
 
 One chip per channel: **red border = on**, **green = off**, **yellow = unknown** (hub not
 connected or no state yet). The panel can be hidden in the settings.
