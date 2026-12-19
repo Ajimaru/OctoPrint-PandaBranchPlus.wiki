@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`afcdcb6`](https://github.com/Ajimaru/OctoPrint-PandaBranchPlus/commit/afcdcb67cd79ba6af77c04fc39286b998c8ad175)
+> Generated from the Python docstrings and JSDoc comments at commit [`852c1f6`](https://github.com/Ajimaru/OctoPrint-PandaBranchPlus/commit/852c1f6b41033c0212c5ae65adef153842fdac7c)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_pandabranchplus`](#octoprint_pandabranchplus) · [`octoprint_pandabranchplus.hardware`](#octoprint_pandabranchplushardware) · [`octoprint_pandabranchplus.panda_ws`](#octoprint_pandabranchpluspanda_ws) · [`octoprint_pandabranchplus.rules`](#octoprint_pandabranchplusrules)
@@ -12,68 +12,82 @@
 
 ### `octoprint_pandabranchplus`
 
+OctoPrint-PandaBranchPlus: control the Panda Branch Plus power channels.
+
+Connects to the device over WebSocket, shows and switches its channels and
+switches them automatically by printer state and temperature rules.
+
 #### class `PandaBranchPlusPlugin`
 
 Bases: `octoprint.plugin.SettingsPlugin`, `octoprint.plugin.AssetPlugin`, `octoprint.plugin.TemplatePlugin`, `octoprint.plugin.StartupPlugin`, `octoprint.plugin.EventHandlerPlugin`, `octoprint.plugin.SimpleApiPlugin`, `octoprint.printer.PrinterCallback`
+
+OctoPrint plugin for the Panda Branch Plus power distribution box.
 
 <details>
 <summary>Methods (16)</summary>
 
 **`get_settings_defaults()`**
 
-_No docstring._
+Return the default plugin settings.
 
 **`get_template_configs()`**
 
-_No docstring._
+Register the tab, settings and sidebar templates.
 
 **`is_template_autoescaped()`**
 
-_No docstring._
+Enable autoescaping for the plugin's templates.
 
 **`get_template_vars()`**
 
-_No docstring._
+Expose the channel layout and printer states to the templates.
 
 **`get_assets()`**
 
-_No docstring._
+Return the plugin's JavaScript, CSS and LESS assets.
 
 **`on_settings_save(data)`**
 
-_No docstring._
+Save the settings and reconnect when the connection settings changed.
 
 **`on_after_startup()`**
 
-_No docstring._
+Apply the log level, register the temperature callback and connect.
 
 **`on_shutdown()`**
 
-_No docstring._
+Apply the shutdown failsafe and close the WebSocket connection.
 
 **`on_event(event, payload)`**
 
-_No docstring._
+Re-apply the channel rules on printer state and connection events.
 
 **`on_printer_add_temperature(data)`**
 
-_No docstring._
+Store the latest temperatures and apply rules if a temperature rule is active.
+
+**Parameters**
+
+- `data`: Temperature sample with ``bed``, ``tool0`` and ``chamber`` entries.
 
 **`get_api_commands()`**
 
-_No docstring._
+Return the simple API commands and their required parameters.
 
 **`is_api_protected()`**
 
-_No docstring._
+Keep power switching behind OctoPrint's authentication.
 
 **`on_api_get(request)`**
 
-_No docstring._
+Return connection status, last known channel states and the channel layout.
 
 **`on_api_command(command, data)`**
 
-_No docstring._
+Handle a simple API command; requires the control permission.
+
+``test_connection`` tests the given (or stored) host; the other commands
+switch, configure or rename a channel.
 
 **`apply_channel_rules(reason='')`**
 
@@ -87,7 +101,7 @@ limited per channel by min_switch_interval.
 
 **`get_update_information()`**
 
-_No docstring._
+Provide the softwareupdate check configuration for this plugin.
 
 </details>
 
@@ -162,11 +176,11 @@ frame_log:
 
 _property_ **`url()`**
 
-_No docstring._
+WebSocket URL of the device.
 
 _property_ **`connected()`**
 
-_No docstring._
+Whether the WebSocket connection is currently established.
 
 **`current_state()`**
 
