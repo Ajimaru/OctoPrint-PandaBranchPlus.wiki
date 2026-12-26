@@ -1,12 +1,12 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`852c1f6`](https://github.com/Ajimaru/OctoPrint-PandaBranchPlus/commit/852c1f6b41033c0212c5ae65adef153842fdac7c)
+> Generated from the Python docstrings and JSDoc comments at commit [`8fd9143`](https://github.com/Ajimaru/OctoPrint-PandaBranchPlus/commit/8fd91437fc6edb8349d1df035a0df1070fe4619c)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_pandabranchplus`](#octoprint_pandabranchplus) · [`octoprint_pandabranchplus.hardware`](#octoprint_pandabranchplushardware) · [`octoprint_pandabranchplus.panda_ws`](#octoprint_pandabranchpluspanda_ws) · [`octoprint_pandabranchplus.rules`](#octoprint_pandabranchplusrules)
 
-**JavaScript:** [`octoprint_pandabranchplus/static/js/pandabranchplus.js`](#octoprint_pandabranchplusstaticjspandabranchplusjs)
+**JavaScript:** [`octoprint_pandabranchplus/static/js/pandabranchplus.js`](#octoprint_pandabranchplusstaticjspandabranchplusjs) · [`octoprint_pandabranchplus/static/js/settings_help.js`](#octoprint_pandabranchplusstaticjssettings_helpjs)
 
 ## Python
 
@@ -406,5 +406,45 @@ OctoPrint callback: apply pushed channel states and connection changes.
 
 - `plugin` (string): Sending plugin's identifier.
 - `data` (Object): Push message of type `state` or `connection`.
+
+</details>
+
+### `octoprint_pandabranchplus/static/js/settings_help.js`
+
+"?" help icons in the settings. This file and css/settings_help.css are the same in
+all of Ajimaru's plugins except for the prefix, which keeps plugins with different
+versions of it from getting in each other's way. The icons come from the help()
+macro at the top of the settings template.
+
+<details>
+<summary>Members (4)</summary>
+
+**`getBubble()`**
+
+Return the bubble that shows the help text, creating it on first use. It sits in
+the body, so neither the dialog's scroll area nor a dimmed section affects it.
+
+**Returns (HTMLElement):** The bubble.
+
+**`placeBubble(icon)`**
+
+Place the bubble above an icon, or below it without enough room above, and keep it
+inside the window.
+
+**Parameters**
+
+- `icon` (HTMLElement): The icon whose help is shown.
+
+**`hideHelp()`**
+
+Hide the bubble.
+
+**`showHelp(icon)`**
+
+Show the help text of an icon.
+
+**Parameters**
+
+- `icon` (HTMLElement): The hovered, focused or tapped icon.
 
 </details>
